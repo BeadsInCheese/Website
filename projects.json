@@ -1,0 +1,146 @@
+{
+  "site": {
+    "name": "aarnituli",
+    "tagline": "Games on itch.io, standalone software utilities, and personal experiments.",
+    "aboutTitle": "About aarnituli",
+    "aboutParagraphs": [
+      "Hi, I'm aarnituli. This is my personal homepage where I collect the games I publish on itch.io alongside various software tools and side projects I've built.",
+      "Feel free to browse the Games tab to play or check out my itch.io releases, explore Misc Software for standalone utilities, or reach out using the links on this page."
+    ],
+    "skills": [
+      "Game Development",
+      "itch.io Releases",
+      "Software & Utilities",
+      "HTML / CSS / JS"
+    ],
+    "links": [
+      {
+        "label": "itch.io",
+        "url": "https://aarnituli.itch.io/"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/aarnituli"
+      },
+      {
+        "label": "Email",
+        "url": "mailto:aarnituli@example.com"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "itch-download-example",
+      "type": "game",
+      "title": "Cardosseum",
+      "category": "Action",
+      "version": "v1.1",
+      "featured": true,
+      "description": "Roguelike deckbuilder where you battle your way to the top in a tournament of magicians.",
+      "tags": [
+        "itch.io",
+        "Download"
+      ],
+      "url": "https://aarnituli.itch.io/cardosseum",
+      "embedUrl": "https://itch.io/embed-upload/15136638?color=640000",
+      "repoUrl": "",
+      "downloadUrl": "https://aarnituli.itch.io/"
+    },
+    {
+      "id": "itch-html5-example",
+      "type": "game",
+      "title": "Cellular bubble state",
+      "category": "Arcade",
+      "version": "v2.1",
+      "featured": true,
+      "description": "A game that mixes the board game Go with cellular automata.",
+      "tags": [
+        "itch.io",
+        "HTML5",
+        "Embed"
+      ],
+      "url": "https://aarnituli.itch.io/",
+      "embedUrl": "https://itch.io/embed-upload/18629188?color=1c2b61",
+      "repoUrl": "",
+      "downloadUrl": "https://aarnituli.itch.io/cellular-bubble-sta"
+    },
+    {
+      "id": "example-web-utility",
+      "type": "software",
+      "title": "Automata music editor",
+      "category": "app",
+      "version": "v0.1.1",
+      "featured": true,
+      "description": "Edit mGenerate dynamic sequences in your browser using logic-gate automata to select and play nodes\n\nExperience a new approach to generative sequencing. Music Automata Editor lets you patch oscillators, filters, and sequencers into a node graph, then uses a customizable logic-gate grid to determine which nodes fire. No downloads or plugins\u2014just open your browser and let the automata drive your sound.",
+      "tags": [
+        "Web",
+        "Embeddable"
+      ],
+      "url": "https://aarnituli.itch.io/music-editor",
+      "embedUrl": "https://itch.io/embed-upload/14674861?color=cbecf0",
+      "repoUrl": "https://github.com/aarnituli",
+      "downloadUrl": ""
+    },
+    {
+      "id": "example-cli-tool",
+      "type": "software",
+      "title": "Tavoitteellinen Arvosana Laskuri",
+      "category": "Web app",
+      "version": "v2.0",
+      "featured": true,
+      "description": "Calculate score brackets for goal oriented exam scores",
+      "tags": [
+        "web app"
+      ],
+      "url": "https://aarnituli.itch.io/arvosana-laskuri",
+      "embedUrl": "https://itch.io/embed-upload/17019257?color=333333",
+      "repoUrl": "",
+      "downloadUrl": ""
+    },
+    {
+      "id": "magical-keyboard",
+      "type": "software",
+      "title": "Magical keyboard",
+      "category": "Utils, windows",
+      "version": "1.0",
+      "featured": true,
+      "description": "Create keybinds for typing strings of text",
+      "tags": [
+        "utility",
+        "quality of life"
+      ],
+      "url": "https://aarnituli.itch.io/magical-keyboard",
+      "embedUrl": "",
+      "repoUrl": "",
+      "downloadUrl": ""
+    },
+    {
+      "id": "ultratype",
+      "type": "game",
+      "title": "Ultratype",
+      "category": "Typing, arcade",
+      "version": "1.0",
+      "featured": false,
+      "description": "Arcade style typing game.",
+      "tags": [],
+      "url": "https://aarnituli.itch.io/ultra-type",
+      "embedUrl": "https://itch.io/embed-upload/12046287?color=11c71e",
+      "repoUrl": "",
+      "downloadUrl": ""
+    },
+    {
+      "id": "test-blog",
+      "type": "blog",
+      "title": "test blog",
+      "category": "blog",
+      "version": "",
+      "featured": false,
+      "description": "New era of gamedev is upon us",
+      "tags": [],
+      "url": "",
+      "embedUrl": "",
+      "repoUrl": "",
+      "downloadUrl": ""
+    }
+  ]
+}
