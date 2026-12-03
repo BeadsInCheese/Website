@@ -1,19 +1,24 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="dark">
 <head>
+  <link rel="shortcut icon" href="favicon.ico" />
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>aarnituli — Home, Games, Misc Software &amp; About</title>
-  <meta name="description" content="Personal homepage of aarnituli featuring itch.io games and software projects.">
-  <link rel="stylesheet" href="styles.css">
-  <script defer src="js/app.js"></script>
+  <title>aarnituli — Home, Games, Misc Software, Blog &amp; About</title>
+  <meta name="description" content="Personal homepage of aarnituli featuring itch.io games, software projects and a blog.">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/views.css">
+  <script type="module" src="js/main.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
 
   <header class="site-header">
     <div class="container header-inner">
-      <a href="#home" class="brand" data-nav="home">
+      <a href="#home" class="brand">
         <span class="brand-mark" aria-hidden="true">&gt;_</span>
         <span class="brand-text" id="site-brand-name">aarnituli</span>
       </a>
@@ -25,22 +30,12 @@
           <span class="nav-toggle-bar"></span>
         </button>
 
-        <ul class="nav-links" id="nav-links" role="tablist">
-          <li role="presentation">
-            <a id="tab-home" href="#home" class="nav-link active" role="tab" aria-selected="true" aria-controls="view-home" data-tab="home">Home</a>
-          </li>
-          <li role="presentation">
-            <a id="tab-games" href="#games" class="nav-link" role="tab" aria-selected="false" aria-controls="view-games" data-tab="games">Games</a>
-          </li>
-          <li role="presentation">
-            <a id="tab-software" href="#software" class="nav-link" role="tab" aria-selected="false" aria-controls="view-software" data-tab="software">Misc Software</a>
-          </li>
-          <li role="presentation">
-            <a id="tab-blog" href="#blog" class="nav-link" role="tab" aria-selected="false" aria-controls="view-about" data-tab="blog">Blog</a>
-          </li>
-          <li role="presentation">
-            <a id="tab-about" href="#about" class="nav-link" role="tab" aria-selected="false" aria-controls="view-about" data-tab="about">About</a>
-          </li>
+        <ul class="nav-links" id="nav-links">
+          <li><a id="tab-home" href="#home" class="nav-link active" data-tab="home">Home</a></li>
+          <li><a id="tab-games" href="#games" class="nav-link" data-tab="games">Games</a></li>
+          <li><a id="tab-software" href="#software" class="nav-link" data-tab="software">Misc Software</a></li>
+          <li><a id="tab-blog" href="#blog" class="nav-link" data-tab="blog">Blog</a></li>
+          <li><a id="tab-about" href="#about" class="nav-link" data-tab="about">About</a></li>
         </ul>
       </nav>
 
@@ -55,19 +50,19 @@
   <main id="main-content" class="container main-content">
     <div id="catalog-banner" class="banner card-surface" hidden></div>
 
-    <!-- HOME TAB -->
-    <section id="view-home" class="view active" role="tabpanel" aria-labelledby="tab-home">
+    <!-- HOME -->
+    <section id="view-home" class="view" aria-labelledby="tab-home">
       <div class="hero card-surface">
-        <div class="hero-badge">Games &amp; Software</div>
+        <div class="hero-badge">Games, Software &amp; Blog</div>
         <h1 class="hero-title" id="hero-title">Welcome to <span class="accent-text">aarnituli</span></h1>
         <p class="hero-subtitle" id="hero-tagline">
           Games on itch.io, standalone software utilities, and personal experiments.
         </p>
         <div class="hero-actions">
-          <a href="#games" class="btn btn-primary" data-tab-jump="games">Browse Games</a>
-          <a href="#software" class="btn btn-secondary" data-tab-jump="software">Browse Misc Software</a>
-          <a href="#blog" class="btn btn-secondary" data-tab-jump="software">Blog</a>
-          <a href="#about" class="btn btn-ghost" data-tab-jump="about">About</a>
+          <a href="#games" class="btn btn-primary">Browse Games</a>
+          <a href="#software" class="btn btn-secondary">Browse Misc Software</a>
+          <a href="#blog" class="btn btn-secondary">Read the Blog</a>
+          <a href="#about" class="btn btn-ghost">About</a>
         </div>
 
         <div class="stats-strip" aria-label="Catalog counts">
@@ -80,6 +75,10 @@
             <span class="stat-label">Misc Software</span>
           </div>
           <div class="stat-item">
+            <span class="stat-value" id="stat-blog">0</span>
+            <span class="stat-label">Blog Posts</span>
+          </div>
+          <div class="stat-item">
             <span class="stat-value" id="stat-embeddable">0</span>
             <span class="stat-label">Play / Run Embedded</span>
           </div>
@@ -88,17 +87,17 @@
 
       <div class="section-header">
         <div>
-          <h2>Featured Projects</h2>
-          <p class="muted">Highlighted games and utilities.</p>
+          <h2>Featured</h2>
+          <p class="muted">Highlighted games, utilities and posts.</p>
         </div>
       </div>
 
       <div class="card-grid three-col" id="featured-grid"></div>
-      <p id="featured-empty" class="empty-state muted" hidden>No featured projects listed yet.</p>
+      <p id="featured-empty" class="empty-state muted" hidden>Nothing featured yet.</p>
     </section>
 
-    <!-- GAMES TAB -->
-    <section id="view-games" class="view" role="tabpanel" aria-labelledby="tab-games" hidden>
+    <!-- GAMES -->
+    <section id="view-games" class="view" aria-labelledby="tab-games" hidden>
       <div class="section-header">
         <div>
           <h1>Games</h1>
@@ -135,8 +134,8 @@
       </div>
     </section>
 
-    <!-- MISC SOFTWARE TAB -->
-    <section id="view-software" class="view" role="tabpanel" aria-labelledby="tab-software" hidden>
+    <!-- MISC SOFTWARE -->
+    <section id="view-software" class="view" aria-labelledby="tab-software" hidden>
       <div class="section-header">
         <div>
           <h1>Misc Software</h1>
@@ -173,8 +172,40 @@
       </div>
     </section>
 
-    <!-- ABOUT PAGE -->
-    <section id="view-about" class="view" role="tabpanel" aria-labelledby="tab-about" hidden>
+    <!-- BLOG: list + single post -->
+    <section id="view-blog" class="view" aria-labelledby="tab-blog" hidden>
+      <div id="blog-list">
+        <div class="section-header">
+          <div>
+            <h1>Blog</h1>
+            <p class="muted">Notes on development, releases and experiments.</p>
+          </div>
+          <div class="toolbar-controls">
+            <div class="filter-group" id="blog-filters" role="group" aria-label="Filter posts by category"></div>
+            <div class="search-wrap">
+              <label class="sr-only" for="blog-search">Search posts</label>
+              <input id="blog-search" class="input" type="search" placeholder="Search posts...">
+            </div>
+          </div>
+        </div>
+
+        <div class="card-grid two-col" id="blog-grid"></div>
+        <p id="blog-empty" class="empty-state muted" hidden>No posts matched your current filter.</p>
+      </div>
+
+      <article id="blog-post" class="post card-surface" hidden>
+        <a href="#blog" class="btn btn-ghost btn-sm">&larr; All posts</a>
+        <header class="post-header">
+          <div class="post-meta" id="blog-post-meta"></div>
+          <h1 class="post-title" id="blog-post-title"></h1>
+          <div class="tag-row" id="blog-post-tags"></div>
+        </header>
+        <div class="prose" id="blog-post-body"></div>
+      </article>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="view-about" class="view" aria-labelledby="tab-about" hidden>
       <div class="about-layout">
         <article class="card-surface about-card">
           <div class="hero-badge">About</div>
@@ -192,45 +223,17 @@
         </aside>
       </div>
     </section>
-
-
-        <!-- ABOUT BLOG -->
-    <section id="view-blog" class="view" role="tabpanel" aria-labelledby="tab-blog" hidden>
-      <div class="blog-layout">
-        <article class="card-surface about-card">
-          <div class="hero-badge">Blog</div>
-          <h1 id="about-title">BLOG aarnituli</h1>
-          <div id="blog-paragraphs"></div>
-
-          <div class="stack-pills" id="about-skills"></div>
-        </article>
-
-        <aside class="card-surface contact-card">
-          <h2>Articles</h2>
-          <p class="muted">Find my games, repositories, or get in touch.</p>
-          <ul class="links-list" id="about-links"></ul>
-        </aside>
-      </div>
-          <div class="filter-group" id="blog-filters" role="group" aria-label="Filter blogs by category"></div>
-          <div class="search-wrap">
-            <label class="sr-only" for="blog-search">Search blogs</label>
-            <input id="blog-search" class="input" type="search" placeholder="Search blogs...">
-          </div>
-          <div class="card-grid three-col" id="blog-grid"></div>
-          <p id="blog-empty" class="empty-state muted" hidden>No games matched your current filter.</p>
-        </div>
-    </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
       <p class="muted">&copy; <span id="footer-year"></span> <span id="footer-brand">aarnituli</span>.</p>
       <div class="footer-links">
-        <a href="#home" data-tab-jump="home">Home</a>
-        <a href="#games" data-tab-jump="games">Games</a>
-        <a href="#software" data-tab-jump="software">Misc Software</a>
-        <a href="#blog" data-tab-jump="blog">Blog</a>
-        <a href="#about" data-tab-jump="about">About</a>
+        <a href="#home">Home</a>
+        <a href="#games">Games</a>
+        <a href="#software">Misc Software</a>
+        <a href="#blog">Blog</a>
+        <a href="#about">About</a>
       </div>
     </div>
   </footer>

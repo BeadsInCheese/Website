@@ -1,0 +1,22 @@
+{
+  "site": {
+    "name": "aarnituli",
+    "tagline": "Games on itch.io, standalone software utilities, and personal experiments.",
+    "aboutTitle": "About aarnituli",
+    "aboutParagraphs": ["Replace this with a few sentences about yourself."],
+    "skills": ["Game Development", "Tools"],
+    "links": [{ "label": "itch.io", "url": "https://itch.io/" }]
+  },
+  "items": [
+    {
+      "id": "welcome-to-the-blog",
+      "type": "blog",
+      "title": "Welcome to the blog",
+      "category": "Meta",
+      "date": "2026-12-02",
+      "featured": true,
+      "description": "How posts work on this site, and a tour of what the markdown renderer supports.",
+      "tags": ["meta", "markdown"]
+    }
+  ]
+}

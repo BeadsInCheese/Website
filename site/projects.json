@@ -71,7 +71,7 @@
       "category": "app",
       "version": "v0.1.1",
       "featured": true,
-      "description": "Edit mGenerate dynamic sequences in your browser using logic-gate automata to select and play nodes\n\nExperience a new approach to generative sequencing. Music Automata Editor lets you patch oscillators, filters, and sequencers into a node graph, then uses a customizable logic-gate grid to determine which nodes fire. No downloads or plugins\u2014just open your browser and let the automata drive your sound.",
+      "description": "Edit mGenerate dynamic sequences in your browser using logic-gate automata to select and play nodes\n\nExperience a new approach to generative sequencing. Music Automata Editor lets you patch oscillators, filters, and sequencers into a node graph, then uses a customizable logic-gate grid to determine which nodes fire. No downloads or plugins—just open your browser and let the automata drive your sound.",
       "tags": [
         "Web",
         "Embeddable"
@@ -129,18 +129,14 @@
       "downloadUrl": ""
     },
     {
-      "id": "test-blog",
       "type": "blog",
       "title": "test blog",
       "category": "blog",
-      "version": "",
+      "date": "2026-12-02",
       "featured": false,
       "description": "New era of gamedev is upon us",
       "tags": [],
-      "url": "",
-      "embedUrl": "",
-      "repoUrl": "",
-      "downloadUrl": ""
+      "id": "test-blog"
     }
   ]
 }
